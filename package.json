@@ -1,0 +1,14 @@
+{
+  "name": "taisho-marron",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc -p .",
+    "dev": "tsc -p . && vite",
+    "watch": "tsc -w -p ."
+  },
+  "devDependencies": {
+    "vite": "7.3.1",
+    "typescript": "5.9.3"
+  }
+}

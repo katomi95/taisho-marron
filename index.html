@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#35121c">
+<title>大正マロン　― 帝都に散る、黄金の甘露 ―</title>
+<meta name="description" content="大正十一年、秋の日本橋。三代目の名を継ぐ前に、栗原誠一郎は父に問う。なぜ栗を三日煮るのか。ブラウザで遊べる短編ノベルADV『大正マロン』。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="大正マロン　― 帝都に散る、黄金の甘露 ―">
+<meta property="og:description" content="大正十一年、東京・日本橋。老舗菓子店の跡取りが、丹波の栗で巴里のどの店にもないマロングラッセを作る。全五章と終章、約20〜30分。">
+<meta property="og:url" content="https://katomi95.github.io/taisho-marron/">
+<meta property="og:image" content="https://katomi95.github.io/taisho-marron/preview.jpg">
+<meta property="og:image:alt" content="夕暮れの日本橋で、栗を手にする小春と誠一郎。大正マロンのタイトル画面">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/crest.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/art/cover.webp">
+<link rel="stylesheet" href="assets/fonts/local.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="foil"><stop stop-color="#94632d"/><stop offset=".46" stop-color="#cc9746"/><stop offset="1" stop-color="#956321"/></linearGradient>
+<g id="petals"><path d="M0 0Q-12-10 -5-16Q0-21 5-16Q12-10 0 0Z"/><path d="M0 0Q-12-10 -5-16Q0-21 5-16Q12-10 0 0Z" transform="rotate(72)"/><path d="M0 0Q-12-10 -5-16Q0-21 5-16Q12-10 0 0Z" transform="rotate(144)"/><path d="M0 0Q-12-10 -5-16Q0-21 5-16Q12-10 0 0Z" transform="rotate(216)"/><path d="M0 0Q-12-10 -5-16Q0-21 5-16Q12-10 0 0Z" transform="rotate(288)"/><circle r="4" fill="#e7ba64"/></g>
+<g id="sprig" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round">
+<path d="M4 34H70Q94 34 110 23C129 9 139 28 125 31Q116 32 120 25M63 34C88 39 105 50 132 38Q148 30 156 36"/>
+<path fill="currentColor" d="M41 34Q60 30 74 32Q55 30 53 21Q69 23 80 32Q75 18 64 13Q80 11 88 29Q100 12 114 10Q107 24 86 33Q63 35 41 34ZM88 38Q100 46 114 42Q105 53 88 38Z"/>
+<path d="M100 30Q119 40 131 33Q152 23 165 38M129 17Q141 7 149 19Q154 26 147 27Q141 27 144 22"/>
+<path fill="currentColor" d="M0 34L6 31L13 34L6 37Z"/><circle cx="48" cy="25" r="2" fill="currentColor"/><circle cx="94" cy="14" r="2" fill="currentColor"/>
+</g>
+<symbol id="ornament" viewBox="0 0 384 68">
+<use href="#sprig"/><use href="#sprig" transform="translate(384 0) scale(-1 1)"/>
+<g transform="translate(192 33)">
+<path d="M-29 5Q-36-20 0-31Q36-20 29 5Q25 25 0 32Q-25 25-29 5Z" stroke="currentColor" fill="none" stroke-width="1.2"/>
+<path fill="currentColor" d="M-20 10C-25-6-6-9 0-22C6-9 25-6 20 10Q2 1-20 10M-19 13Q0 6 19 13C14 24-14 24-19 13M-14 1Q-12-5-5-9Q-12-2-11 4Z" fill-rule="evenodd"/>
+<path d="M-23-16Q-42-10-28 11Q-20 20-15 24M23-16Q42-10 28 11Q20 20 15 24" stroke="currentColor" fill="none"/>
+</g></symbol>
+<symbol id="corner" viewBox="0 0 148 148">
+<g stroke="currentColor" fill="none" stroke-width="1.5">
+<path d="M0 137V36Q1 6 37 6H100L110 0H148M137 0H36Q6 1 6 37V100L0 110V148"/>
+<path d="M5 75Q14 43 57 30Q81 22 79 11Q78 3 69 8Q60 13 69 17M75 5Q43 14 30 57Q22 81 11 79Q3 78 8 69Q13 60 17 69"/>
+<path d="M14 14Q44 44 75 24Q91 15 117 9M14 14Q44 44 24 75Q15 91 9 117"/>
+</g>
+<g fill="currentColor"><path d="M7 8Q25 5 27 28Q8 26 7 8M12 93Q35 84 31 70Q21 73 12 93M93 12Q84 35 70 31Q73 21 93 12M39 39Q50 36 58 36Q53 50 39 39M39 39Q36 50 36 58Q50 53 39 39"/><use href="#petals" transform="translate(35 35) scale(.59)"/><circle cx="118" cy="9" r="2.4"/><circle cy="118" cx="9" r="2.4"/></g>
+</symbol>
+</defs>
+</svg>
+<main id="game" data-view="title">
+ <div id="set" aria-hidden="true"><div id="scenes"></div><div id="wash"></div><div id="cast"></div></div>
+ <div id="jacket"></div><canvas id="air" aria-hidden="true"></canvas>
+ <div class="frame" aria-hidden="true"><svg><use href="#corner"/></svg><svg><use href="#corner"/></svg><svg><use href="#corner"/></svg><svg><use href="#corner"/></svg></div>
+ <section id="title" aria-label="タイトル">
+  <div class="front">
+   <div class="logo">
+    <svg class="orn"><use href="#ornament"/></svg>
+    <h1 aria-label="大正マロン"><span>大正</span><b>マロン</b></h1>
+    <p>帝都に散る、黄金の甘露</p>
+    <div class="latin" lang="en">TAISHŌ MARRON</div>
+   </div>
+   <nav id="homeMenu" aria-label="メインメニュー">
+    <button data-a="new" data-icon="quill">はじめから</button>
+    <button data-a="load" data-icon="book">つづきから</button>
+    <button data-a="album" data-icon="flower">鑑賞室</button>
+    <button data-a="options" data-icon="settings">環境設定</button>
+   </nav>
+  </div>
+ </section>
+ <section id="novel" hidden>
+  <div id="readarea" aria-label="物語を進める"></div>
+  <div id="chapter"><small></small><span></span></div>
+  <div id="interlude" hidden></div>
+  <div id="dialogue">
+   <div id="who"></div>
+   <div id="writing"><p id="words" aria-live="polite"></p><span id="cursor" aria-hidden="true"></span></div>
+   <nav id="actions" aria-label="物語の操作">
+    <button data-a="log" data-icon="log">履歴</button>
+    <button data-a="auto" data-icon="play">オート</button>
+    <button data-a="skip" data-icon="skip">既読スキップ</button>
+    <button data-a="save" data-icon="save">セーブ</button>
+    <button data-a="load" data-icon="book">ロード</button>
+    <button data-a="options" data-icon="settings">設定</button>
+   </nav>
+  </div>
+  <div id="choice" hidden></div>
+ </section>
+ <div id="tools">
+  <button class="circle" data-a="sound" aria-label="音楽を再生" title="音楽を再生"></button>
+  <button class="circle" data-a="hide" data-icon="eye" aria-label="文章を隠す" title="文章を隠す" hidden></button>
+  <button class="circle" data-a="menu" data-icon="menu" aria-label="メニュー" title="メニュー" hidden></button>
+  <button class="circle" data-a="full" data-icon="full" aria-label="全画面" title="全画面"></button>
+ </div>
+ <section id="fin" hidden><div><svg class="orn"><use href="#ornament"/></svg><h2>大正マロン</h2><p>帝都に散る、黄金の甘露</p><strong>終</strong><button class="paper" data-a="title">タイトルへ戻る</button></div></section>
+ <dialog id="modal" aria-labelledby="panelTitle"><div id="sheet"><header><h2 id="panelTitle"></h2><button class="circle" data-a="close" data-icon="close" aria-label="閉じる"></button></header><div id="content"></div></div></dialog>
+ <div id="notice" role="status"></div>
+</main>
+<script src="game.js"></script>
+</body>
+</html>

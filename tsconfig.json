@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "target": "ES2020",
+    "module": "none",
+    "lib": [
+      "DOM",
+      "ES2020"
+    ],
+    "outFile": "game.js",
+    "noEmitOnError": true
+  },
+  "files": [
+    "src/scenario.ts",
+    "src/ruby.ts",
+    "src/stage.ts",
+    "src/story.ts",
+    "src/menu.ts"
+  ]
+}
